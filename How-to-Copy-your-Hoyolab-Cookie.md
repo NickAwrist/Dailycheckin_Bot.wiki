@@ -11,7 +11,7 @@ Click on your profile on the top right corner.
 ![enter image description here](https://github.com/NickAwrist/Hoyolab_Bot/blob/main/tutorial_images/homepage-mh.png?raw=true)
 
 ### Step 4
-Expand the inspect element tab and click on the **Network** tab. Then click **Fetch/XHR**.
+Expand the inspect element tab and click on the **Network** tab. Then click **Fetch/XHR**. *You may need to refresh the page for entires to show.*
 ![enter image description here](https://github.com/NickAwrist/Hoyolab_Bot/blob/main/tutorial_images/network_tab-mh.png?raw=true)
 
 ### Step 5
