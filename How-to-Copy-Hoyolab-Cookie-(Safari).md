@@ -1,4 +1,4 @@
-# How to copy Hoyolab cookies (Safari)
+# How to Copy Hoyolab cookie (Safari)
 
 
 ## Enabling Inspect Element
