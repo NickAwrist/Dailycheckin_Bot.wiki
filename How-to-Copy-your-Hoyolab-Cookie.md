@@ -1,5 +1,8 @@
 # How do copy your Hoyolab Cookies
+## Safari
+[How to Copy your Hoylab Cookie (Safari)](https://github.com/NickAwrist/Hoyolab_Bot/wiki/How-to-Copy-your-Hoyolab-Cookie-(Safari))
 
+## Google Chrome
 ### Step 1:
 Go to hoyolab.com and if you are already logged in, log out. Then login.
 
@@ -12,7 +15,7 @@ Click on your profile on the top right corner.
 
 ### Step 4:
 The following steps are all done in Google Chrome. If you are using a different browser your inspect element may look a little different but the process is the same.
-Expand the inspect element tab and click on the **Network** tab. Then click **Fetch/XHR**. *You may need to refresh the page for entires to show.*
+Expand the inspect element tab and click on the **Network** tab. Then click **Fetch/XHR**. *You may need to refresh the page for entries to show.*
 ![enter image description here](https://github.com/NickAwrist/Hoyolab_Bot/blob/main/tutorial_images/network_tab-mh.png?raw=true)
 
 ### Step 5:
